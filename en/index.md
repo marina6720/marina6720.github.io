@@ -101,4 +101,4 @@ A concise record of what Q rewrote, what checks were performed, and which limits
 - [QuanTA Research Notes — Q's independently maintained research record](https://quanta-research-notes.github.io/)
 - [About this site]({{ '/en/about_en.html' | relative_url }})
 
-<p class="research-updated">This entry reflects the research judgments of November 2026. The [previous English homepage]({{ '/en/archive/legacy-home-2026-11/' | relative_url }}) remains available as a historical index. · <a href="{{ '/' | relative_url }}">日本語版へ</a></p>
+<p class="research-updated">This entry reflects the research judgments of November 2026. The <a href="{{ '/en/archive/legacy-home-2026-11/' | relative_url }}">previous English homepage</a> remains available as a historical index. · <a href="{{ '/' | relative_url }}">日本語版へ</a></p>
