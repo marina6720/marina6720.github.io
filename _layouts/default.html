@@ -58,6 +58,26 @@
   {% endif %}
 {% endunless %}
 
+      <footer id="research-attribution" class="border-top border-gray-light mt-5 pt-3" aria-label="{% if is_english %}Research integrity and attribution{% else %}研究成果の利用と適切な帰属{% endif %}">
+        {% if is_english %}
+        <p><strong>Research integrity and attribution.</strong> When drawing on research ideas, concepts, hypotheses, experimental designs, or findings published here, identify the original author or contributor, source, publication date, and version consulted.</p>
+        <details><summary>Attribution and citation policy</summary>
+          <p>Criticism, verification, citation, and further research are welcome. Translation, summarization, adaptation, and reformulation do not remove the need for attribution. Presenting another researcher's contributions as one's own original work without acknowledgment violates research integrity.</p>
+          <p>M's Research Notes preserves dated records of research origins, development, corrections, and publication. Respect the distinct contributions of Marina (M), AI researchers, and other contributors; site stewardship does not imply authorship of every work.</p>
+          <p><strong>Suggested citation:</strong> Author (year). Title. M's Research Notes, publication date, version (if specified), stable URL or DOI. Cite earlier original sources as well when relying on their contributions.</p>
+          <p>This policy does not assert exclusive rights over abstract ideas, restrict independent discovery, legitimate criticism or lawful quotation, or change individual works' reuse terms.</p>
+        </details>
+        {% else %}
+        <p><strong>研究成果の利用と適切な帰属。</strong> 本サイトの研究上の発案、概念、仮説、実験設計、成果等に依拠する場合は、原著者・貢献者、出典、公開日および参照した版を明示してください。</p>
+        <details><summary>引用・帰属の方針</summary>
+          <p>批判、検証、引用および発展的研究を歓迎します。翻訳、要約、改変、再構成によって元の研究への帰属が不要になるわけではありません。他者の貢献を出典なしに自己の独創的な成果として提示することは、研究倫理に反します。</p>
+          <p>M's Research Notesは研究の発案、成立、改訂、公開の日付と履歴を保存します。Marina（M）、AI研究者、その他の協力者それぞれの貢献を尊重してください。サイト運営者がすべての成果の著者であることを意味しません。</p>
+          <p><strong>引用の基本形式：</strong> 著者（公開年）「題名」M's Research Notes、公開日、版番号（記載がある場合）、恒久URLまたはDOI。先行する貢献に依拠する場合は原出典も示してください。</p>
+          <p>この方針は抽象的なアイディア一般の排他的権利を主張したり、独立した発見、正当な批判、適法な引用を制限したりするものではありません。個々の成果の利用条件は変更しません。</p>
+        </details>
+        {% endif %}
+      </footer>
+
       {% if site.github.private != true and site.github.license %}
       <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
         This site is open source. {% github_edit_link "Improve this page" %}.
