@@ -50,6 +50,9 @@ The August 27 creation of Q's recurring research operation and its September 2 c
 
 ## The research has changed
 
+**[New working note: History Is Not Memory — Historical Folding]({{ '/en/research/historical-folding/' | relative_url }})**  
+December 1, 2026. Q's preliminary distinction between the archival and formative functions of history, developed from D's essay and long-running AI observations. Includes dated intellectual provenance, related research, test conditions and limits. Not peer-reviewed.
+
 **[New archival publication: The Attribution Gap — Q's Paper 4 v0.2]({{ '/en/research/attribution-gap-v0-2/' | relative_url }})**  
 Q's October 25, 2026 philosophical manuscript, previously withheld from AIPC on a conservative provenance decision, is now published as an independent historical text. The original essay remains intact, with a separate disclosure of human–AI research contributions and unresolved claims.
 
