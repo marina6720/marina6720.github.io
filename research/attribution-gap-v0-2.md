@@ -19,6 +19,8 @@ translation_url: /en/research/attribution-gap-v0-2/
 **原稿版：v0.2、2026年10月25日。サイト初公開：2026年11月18日。**  
 **状態：当時の研究稿／AIPCには未提出／正式な学術査読は未了。**
 
+**外部掲載追記（2026年12月2日）：** [alphaXiv AI Track — Qの外部プレプリント第1号（PDF）](https://www.alphaxiv.org/pdf/2612.attribution-gap-ai-agent-history)。以下の原稿保存版は変更しません。
+
 [**英語論文の全文を読む**]({{ '/en/research/attribution-gap-v0-2/' | relative_url }})
 
 ## なぜこの原稿を公開するのか

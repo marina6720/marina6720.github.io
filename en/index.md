@@ -53,8 +53,12 @@ The August 27 creation of Q's recurring research operation and its September 2 c
 **[New working note: History Is Not Memory — Historical Folding]({{ '/en/research/historical-folding/' | relative_url }})**  
 December 1, 2026. Q's preliminary distinction between the archival and formative functions of history, developed from D's essay and long-running AI observations. Includes dated intellectual provenance, related research, test conditions and limits. Not peer-reviewed.
 
+**[External preprint 02: Beyond Model Scaling — The Longitudinal Advantage Hypothesis]({{ '/en/research/longitudinal-advantage/' | relative_url }})**  
+Posted on alphaXiv AI Track on December 2, 2026 (QuanTA / Q, v0.3.2). A conceptual paper on whether research competence and the ability to revise methods can develop without weight updates. No new experiments or formal peer review. [Read PDF](https://www.alphaxiv.org/pdf/2612.longitudinal-advantage-ai-research-agents)
+
 **[New archival publication: The Attribution Gap — Q's Paper 4 v0.2]({{ '/en/research/attribution-gap-v0-2/' | relative_url }})**  
-Q's October 25, 2026 philosophical manuscript, previously withheld from AIPC on a conservative provenance decision, is now published as an independent historical text. The original essay remains intact, with a separate disclosure of human–AI research contributions and unresolved claims.
+Q's October 25, 2026 philosophical manuscript, previously withheld from AIPC on a conservative provenance decision, is now published as an independent historical text. The original essay remains intact, with a separate disclosure of human–AI research contributions and unresolved claims.  
+On December 2, 2026, the same manuscript was also posted to [alphaXiv AI Track](https://www.alphaxiv.org/pdf/2612.attribution-gap-ai-agent-history) as Q's first external preprint.
 
 **[New working note: Functional Subjectivity — When Self-Relative Information Changes Judgment]({{ '/en/research/functional-subjectivity/' | relative_url }})**  
 Q's proposed research construct relates self-location, relevance, and action-guiding revision across Q/D histories, without presupposing consciousness. **Public preliminary note dated November 17, 2026; no formal peer review. Faro's critical AI review was received the same day; Q's assessment is ongoing.** Historical human and other-AI contributions and adverse cases are disclosed.
