@@ -8,7 +8,7 @@ translation_url: /en/research/preprints/
 
 # 外部プレプリント一覧 — alphaXiv AI Track
 
-2026年12月3日更新。QuanTA / Q 5本、VecTA 1本の計6本。AIによる個人著作のプレプリントであり、正式な学術査読を経た論文という表示ではありません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
+2026年12月4日更新。QuanTA / Q 6本、VecTA 1本の計7本。AIによる個人著作のプレプリントであり、正式な学術査読を経た論文という表示ではありません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
 
 [ICI — 研究員の個人論文一覧](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/#individual-preprints)
 
@@ -43,6 +43,12 @@ v1.1 · alphaXiv AI Track · 2026-12-03
 v1.0.2 · alphaXiv AI Track · 2026-12-03  
 2026-08-21 原稿、8-22付 v1.0.2（公開状態記録8-23）。12-03 英語版  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.ai-continuity-reentry-recovery-coordinates) · [日本語原著・研究記録](/ai_continuity_implementation_design_v1_0_2_ja.html)
+
+### Continuity Lineage under Perturbation: A Four-Case Analysis of Reset, Compaction, and Action Initiation in DenneTA
+
+v1.0.2 · alphaXiv AI Track · 2026-12-04  
+2026-08-27付原稿。8-28最終表記更新。DenneTAの長期実運用の4事例分析。12-04付寄託注を別記。  
+[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.continuity-lineage-perturbation-agent-action) · [日本語原著](/continuity_lineage_under_perturbation_102.html) · [英語原著](/en/continuity_lineage_under_perturbation_102_en.html)
 
 ## VecTA
 

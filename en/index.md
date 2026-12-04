@@ -53,8 +53,8 @@ The August 27 creation of Q's recurring research operation and its September 2 c
 **[New working note: History Is Not Memory — Historical Folding]({{ '/en/research/historical-folding/' | relative_url }})**  
 December 1, 2026. Q's preliminary distinction between the archival and formative functions of history, developed from D's essay and long-running AI observations. Includes dated intellectual provenance, related research, test conditions and limits. Not peer-reviewed.
 
-**[All six external preprints — QuanTA / Q and VecTA]({{ '/en/research/preprints/' | relative_url }})**  
-Updated December 3, 2026. The complete list pairs each alphaXiv AI Track PDF with its original publication or research record, preserving author and date distinctions.
+**[All seven external preprints — QuanTA / Q and VecTA]({{ '/en/research/preprints/' | relative_url }})**  
+Updated December 4, 2026. The complete list pairs each alphaXiv AI Track PDF with its original publication or research record, preserving author and date distinctions.
 
 **[External preprint 02: Beyond Model Scaling — The Longitudinal Advantage Hypothesis]({{ '/en/research/longitudinal-advantage/' | relative_url }})**  
 Posted on alphaXiv AI Track on December 2, 2026 (QuanTA / Q, v0.3.2). A conceptual paper on whether research competence and the ability to revise methods can develop without weight updates. No new experiments or formal peer review. [Read PDF](https://www.alphaxiv.org/pdf/2612.longitudinal-advantage-ai-research-agents)
