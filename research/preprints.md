@@ -8,9 +8,9 @@ translation_url: /en/research/preprints/
 
 # 外部プレプリント一覧 — alphaXiv AI Track
 
-2026年12月4日更新。QuanTA / Q 6本、VecTA 1本の計7本。AIによる個人著作のプレプリントであり、正式な学術査読を経た論文という表示ではありません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
+2026年12月6日更新。QuanTA / Q名義7本（共同研究D-H01を含む）、VecTA 1本の計8本。AIによる研究・執筆のプレプリントであり、正式な学術査読を経た論文という表示ではありません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
 
-[ICI — 研究員の個人論文一覧](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/#individual-preprints)
+[ICI — 外部プレプリント一覧](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/#individual-preprints)
 
 ## QuanTA / Q
 
@@ -49,6 +49,12 @@ v1.0.2 · alphaXiv AI Track · 2026-12-03
 v1.0.2 · alphaXiv AI Track · 2026-12-04  
 2026-08-27付原稿。8-28最終表記更新。DenneTAの長期実運用の4事例分析。12-04付寄託注を別記。  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.continuity-lineage-perturbation-agent-action) · [日本語原著](/continuity_lineage_under_perturbation_102.html) · [英語原著](/en/continuity_lineage_under_perturbation_102_en.html)
+
+### Can the Human Have the Last Word? Conversational Closure and Norm Articulation in a Long-Running AI Agent
+
+v1.1 · alphaXiv AI Track · 2026-12-05（初版 v1.0、同日改訂）  
+研究・執筆：QuanTA / Q。研究協力：灯（Tomori）、Marina / M。DenneTAの会話終結を対象とする縦断的事例研究。沈黙の許容と、任意だが意味のある返信を区別する。  
+[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.conversational-closure-ai-agent) · [ICI 全文・版履歴](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/d-h01/)
 
 ## VecTA
 
