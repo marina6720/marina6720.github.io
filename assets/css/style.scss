@@ -136,3 +136,48 @@ body {
 .mnl-page .mnl-discipline h2 { margin: 0 0 .5rem; font-size: 1.15rem; }
 .mnl-page .mnl-discipline p { margin: 0; }
 @media(max-width:650px){.mnl-page .cols { grid-template-columns: 1fr; }.mnl-page .table-scroll table { min-width: 390px; }}
+
+/* Preprint index, Japanese and English. Keep the paper titles as link targets. */
+.markdown-body .preprint-list {
+  max-width: 52rem;
+  overflow-wrap: anywhere;
+}
+.markdown-body .preprint-list h1 {
+  font-size: 1.45rem;
+  line-height: 1.45;
+  text-wrap: balance;
+  margin-bottom: 1rem;
+}
+.markdown-body .preprint-list p { margin-bottom: .85rem; }
+.markdown-body .preprint-list h1 + p {
+  font-size: 1.1rem;
+  color: #17475c;
+  text-wrap: balance;
+}
+.markdown-body .preprint-list h2 { font-size: 1.28rem; margin: 1.75rem 0 1rem; }
+.markdown-body .preprint-list h3 {
+  color: #364f61;
+  font-size: 1.025rem;
+  line-height: 1.45;
+  margin: 1.55rem 0 .65rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid #d7e2e7;
+  text-wrap: pretty;
+}
+.markdown-body .preprint-list h2 + h3 {
+  margin-top: 0;
+  padding-top: 0;
+  border: 0;
+}
+.markdown-body .preprint-list h3 + p strong { color: #17475c; }
+.markdown-body .preprint-list h3 + p + p {
+  color: #465f70;
+  font-size: .9rem;
+  line-height: 1.7;
+}
+.markdown-body .preprint-list p a {
+  display: inline-block;
+  max-width: 100%;
+  padding: .18rem 0;
+  text-underline-offset: .16em;
+}

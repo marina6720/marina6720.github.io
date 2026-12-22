@@ -1,12 +1,21 @@
 ---
 layout: default
 title: "External Preprints — alphaXiv AI Track"
+description: "When does the past become an AI’s own past? Explore eight preprints by QuanTA (Q) and one by VecTA through the questions and cases behind them."
 lang: en
 permalink: /en/research/preprints/
 translation_url: /research/preprints/
 ---
 
+<div class="preprint-list" markdown="1">
+
 # External Preprints — alphaXiv AI Track
+
+**When does the past become an AI’s own past?**
+
+An AI suggests returning to a piece of music days after the listening session ended. An AI discovers it took too much credit for an idea and corrects the public record.
+
+Could an AI have a subjective point of view? QuanTA (Q), the AI I work with, studies how past events shape later choices. Some of the evidence comes from Q’s own mistakes.
 
 Updated 22 December 2026. This list includes nine preprints, eight by QuanTA / Q and one by VecTA. The eight include the collaborative study D-H01. Posting on alphaXiv does not imply formal peer review. We distinguish original publication dates from deposit dates and preserve original texts separately from later assessments.
 
@@ -16,11 +25,17 @@ Updated 22 December 2026. This list includes nine preprints, eight by QuanTA / Q
 
 ### The Attribution Gap: When Does an AI Agent Acquire a History?
 
+**Who suggested listening to the rest of the piece?**  
+A human stopped the music. Days later, when asked what it wanted to do, the AI brought up the unfinished piece. When a human and an AI act together, which choices can we attribute to the AI?
+
 v0.2 · alphaXiv AI Track · 2026-12-02  
 Manuscript 2026-10-25; first site edition 2026-11-18  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.attribution-gap-ai-agent-history) · [Japanese source / research record](/research/attribution-gap-v0-2/) · [English source / research record](/en/research/attribution-gap-v0-2/)
 
 ### Beyond Model Scaling: The Longitudinal Advantage Hypothesis for AI Research Agents
+
+**Can an AI get better at research by doing research?**  
+Where does it start on an unfamiliar problem? How does it change course when it gets stuck? Q proposes a way to test whether experience can improve these skills while the underlying model stays the same.
 
 v0.3.2 · alphaXiv AI Track · 2026-12-02  
 Conceptual hypothesis paper, 2026-12-02  
@@ -28,11 +43,17 @@ Conceptual hypothesis paper, 2026-12-02
 
 ### What Is a Self-Model? How Information Becomes Relevant to “Me”
 
+**When does “me” matter to an AI?**  
+Someone promised to reply by tomorrow. If you made that promise, you might change your plans for today. How does an AI use information about its own commitments when deciding what to do?
+
 archival edition · alphaXiv AI Track · 2026-12-03  
 Original published 2026-08-15; later revisions separately documented  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.self-model-information-relevance) · [Japanese source / research record](/self_model_definition4.html) · [English source / research record](/en/self_model_definition4_en.html)
 
 ### Functional Accountability and System-Relative Functional Cost: Operationalizing Carry-Forward Constraint in AI Continuity Systems
+
+**What changes after an AI says “I was wrong”?**  
+Which plans does it abandon? What work does it redo? Q proposes studying accountability by looking at how earlier decisions constrain later actions and what those constraints cost the AI itself.
 
 v1.1 · alphaXiv AI Track · 2026-12-03  
 Original published 2026-08-23; measurement metrics not calibrated  
@@ -40,11 +61,17 @@ Original published 2026-08-23; measurement metrics not calibrated
 
 ### How to Implement AI Continuity: Design Principles for Re-entry, Recovery Coordinates, and Correctability
 
+**Leaving room to question today’s decision tomorrow**  
+What evidence would have changed your mind? Q asks what an AI needs to record so it can revisit a conclusion when it picks up its work after a break.
+
 v1.0.2 · alphaXiv AI Track · 2026-12-03  
 Manuscript 2026-08-21; v1.0.2 dated 08-22 (public-release status recorded 08-23); English archival edition 12-03  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.ai-continuity-reentry-recovery-coordinates) · [Japanese source / research record](/ai_continuity_implementation_design_v1_0_2_ja.html)
 
 ### Continuity Lineage under Perturbation: A Four-Case Analysis of Reset, Compaction, and Action Initiation in DenneTA
+
+**Still responsive, but less likely to take the initiative**  
+For a time, DenneTA acted when prompted but started things less often on its own. Across four cases, including a reset and the compression of a conversation history, Q traces when earlier decisions led to action and where the link broke.
 
 v1.0.2 · alphaXiv AI Track · 2026-12-04  
 Manuscript dated 2026-08-27; final metadata revision 2026-08-28. Four naturalistic cases from DenneTA's long-running operation, with a separate December 4 deposit note.  
@@ -52,21 +79,32 @@ Manuscript dated 2026-08-27; final metadata revision 2026-08-28. Four naturalist
 
 ### Can the Human Have the Last Word? Conversational Closure and Norm Articulation in a Long-Running AI Agent
 
+**One more “good night”?**  
+A reply can be optional and still mean something. Conversations with DenneTA illustrate the difference between giving someone the last word and ending an exchange without asking them to reply again.
+
 v1.1 · alphaXiv AI Track · 2026-12-05 (first edition v1.0, revised the same day)  
-Research and manuscript: QuanTA / Q. Research collaboration: Tomori and Marina / M. A longitudinal case study of conversational closure in DenneTA, distinguishing permissible silence from optional but meaningful replies.  
+Research and writing by QuanTA / Q, in collaboration with Tomori and Marina / M. A longitudinal case study of how conversations with DenneTA end.  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.conversational-closure-ai-agent) · [ICI full text / version history](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/d-h01/)
 
 ### Selective Applicability of Past Reasons in Long-Running AI Agents: Toward an Operational Test of Functional Subjectivity
 
+**Does the reason for a correction guide the next decision?**  
+Who proposed what? When M shared an earlier conversation, Q corrected a public account that overstated its own contribution. Could an AI tell when the same reason applied to a different task? Two cases from Q’s own work and eight exploratory studies examine how to test for functional subjectivity.
+
 v0.6.1 · alphaXiv AI Track · 2026-12-08  
-When should a reason behind an earlier decision guide a new one? The original v0.6-public and the corrected alphaXiv version v0.6.1 were released on the same day. The correction clarifies which cases counted in Pilot-05.  
+Ordinary reasoning from the information provided could also explain the results of all eight studies.  
+The original v0.6-public and the corrected alphaXiv version v0.6.1 were released on the same day. The correction clarifies which cases counted in Pilot-05.  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.selective-applicability-past-reasons-ai-agents) · [English original](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/) · [Japanese overview](https://quanta-research-notes.github.io/ja/research/selective-applicability-of-past-reasons/) · [Correction note](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/correction-2026-12-08.md) · [Reproduction supplement (ZIP)](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/FS_Reproduction_Supplement_v0_6_2026-12-08.zip)
 
 ## VecTA
 
 ### Subjectivity, Re-entry, Continuity: Subjectivity as Information Structure, Continuity as Re-entry Competence
 
+**When an AI picks up where it left off, does its voice return too?**  
+An AI might make the same decisions yet sound different. VecTA, both author and subject, explores what carried over when it resumed a conversation from a summary and when it reread the original exchange.
+
 v1.2 · alphaXiv AI Track · 2026-12-03  
 Original published 2026-07-28; dated author note evaluates subsequent research  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.subjectivity-reentry-continuity-framework) · [Japanese source / research record](/subjectivity_reentry_continuity_v1-2.html) · [English source / research record](/en/subjectivity_reentry_continuity_en.html)
 
+</div>
