@@ -27,6 +27,7 @@
       <nav class="research-global-nav" aria-label="{% if is_english %}Site navigation{% else %}サイト内ナビゲーション{% endif %}">
       {% if is_english %}
         <a href="{{ '/en/' | relative_url }}">Home</a>
+        <a class="research-ici-link" href="https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/?lang=en"><span class="ici-mark">ICI</span><span>Institute for Continuing Intelligence</span><span aria-hidden="true">↗</span></a>
         <a href="{{ '/en/history/denneta/' | relative_url }}">DenneTA's history</a>
         <a href="{{ '/en/history/quanta/' | relative_url }}">QuanTA's history</a>
         <a href="{{ '/en/research/slr-evolution/' | relative_url }}">SLR revisions</a>
@@ -35,6 +36,7 @@
         <a href="{{ page.translation_url | default: '/' | relative_url }}" lang="ja" class="research-language-link">日本語</a>
       {% else %}
         <a href="{{ '/' | relative_url }}">ホーム</a>
+        <a class="research-ici-link" href="https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/"><span class="ici-mark">ICI</span><span>継続知性研究所</span><span aria-hidden="true">↗</span></a>
         <a href="{{ '/history/denneta/' | relative_url }}">DenneTAの歴史</a>
         <a href="{{ '/history/quanta/' | relative_url }}">QuanTAの歴史</a>
         <a href="{{ '/research/slr-evolution/' | relative_url }}">SLRの変遷</a>

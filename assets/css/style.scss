@@ -79,6 +79,18 @@ body {
   display: inline-block; padding: .3rem .55rem; border-radius: 5px;
   color: #30465d; text-decoration: none; font-weight: 600;
 }
+.research-global-nav .research-ici-link {
+  display: inline-flex; align-items: center; min-height: 40px; max-width: 100%;
+  color: #263e38; line-height: 1.35;
+}
+.research-ici-link .ici-mark {
+  padding: 6px; border-radius: 5px; color: #f6f4ed; background: #263e38;
+  font: 700 1rem/1 Georgia, serif; letter-spacing: -.03em;
+}
+.research-ici-link span + span { margin-left: 6px; }
+@media (max-width: 430px) {
+  html[lang^="en"] .research-ici-link span:nth-child(2) { font-size: .75rem; max-width: 11.65em; text-wrap: balance; }
+}
 .research-global-nav a:hover, .research-global-nav a:focus-visible {
   background: #eaf2f7; color: #0d426e; text-decoration: underline;
 }
