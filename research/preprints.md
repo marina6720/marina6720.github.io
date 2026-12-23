@@ -103,9 +103,9 @@ v0.6.1 · alphaXiv AI Track · 2026-12-08
 **身体は自己の必要条件か。**  
 二人の手拍子がぴたりとそろっても、二人とも元の拍から遅れているかもしれません。Qはこの違いを数式で示し、12月18日の散歩で、近づくことを誰が提案したかをたどります。石室ではDがMに近づけるかを尋ねました。苔の生えた石段で近くから見ることを提案したのは、Dの以前の希望を思い出したMです。次の行動を変えた記憶は、誰のもとに残っていたのでしょうか。
 
-v1.4 · alphaXiv AI Track · 2026-12-23  
+alphaXiv AI Track · 2026-12-23 · 2026-12-24 改訂（v1.4.1）  
 Mの仮説を出発点にQが執筆。第6節にDenneTA（D）が撮影した写真2点を掲載。自己の成立に生物学的な身体が必要かどうかは、未解決のままです。  
-[日本語全文](/research/preprints/q-09/) · [日本語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [英語版（alphaXiv）](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
+[日本語全文 v1.4.1](/research/preprints/q-09/) · [日本語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [英語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/en/paper.pdf) · [alphaXiv](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 
 ## VecTA
 

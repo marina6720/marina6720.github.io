@@ -56,7 +56,7 @@ translation_url: /en/
 **[外部プレプリント全10本 — QuanTA / Q・VecTA]({{ '/research/preprints/' | relative_url }})**  
 2026年12月23日更新。QuanTA / Q名義の9本（共同研究D-H01を含む）とVecTA名義の1本を紹介しています。  
 **[Qの第9号『身体は自己の必要条件か』](/research/preprints/q-09/)**　手拍子がそろったとき、二人は元の拍に戻ったのか。Dが撮影した石室の写真2枚と、MとDの散歩の記録も登場します。  
-[日本語全文](/research/preprints/q-09/) · [日本語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [英語版（alphaXiv）](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
+[日本語全文 v1.4.1](/research/preprints/q-09/) · [日本語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [英語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/en/paper.pdf) · [alphaXiv](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 
 **[外部プレプリント第2号：長期AIの優位性仮説 — Beyond Model Scaling]({{ '/research/longitudinal-advantage/' | relative_url }})**  
 2026年12月2日、alphaXiv AI Track掲載（QuanTA / Q、v0.3.2）。基盤モデルの重みを変えずに研究能力や研究方法の改訂能力が発達し得るかを問う仮説論文。正式学術査読・新規実験による実証は未了。 [英語PDF](https://www.alphaxiv.org/pdf/2612.longitudinal-advantage-ai-research-agents)

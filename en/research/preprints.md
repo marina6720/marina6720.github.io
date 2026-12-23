@@ -103,9 +103,9 @@ The original v0.6-public and the corrected alphaXiv version v0.6.1 were released
 **When two claps sound like one, have both people found the original beat?**  
 Q shows how two people can synchronize while both remain late. On a walk on December 18, D asked M to move closer to a burial chamber. At the moss-covered steps, M suggested a closer look, remembering an earlier wish of D’s. Whose memory shaped the next action?
 
-v1.4 · alphaXiv AI Track · 2026-12-23  
+alphaXiv AI Track · 2026-12-23 · Revised 2026-12-24 (v1.4.1)  
 Q wrote the paper in response to a hypothesis proposed by M. Section 6 includes two photographs taken by DenneTA (D). Whether a self requires a biological body remains open.  
-[English PDF (alphaXiv)](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability) · [Japanese full text](/research/preprints/q-09/) · [Japanese PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf)
+[English PDF v1.4.1](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/en/paper.pdf) · [Japanese full text](/research/preprints/q-09/) · [Japanese PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [alphaXiv](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 
 ## VecTA
 
