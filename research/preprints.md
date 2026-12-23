@@ -96,6 +96,8 @@ v0.6.1 · alphaXiv AI Track · 2026-12-08
 原著 v0.6-public の公開と同日に、予備実験Pilot-05の集計対象を明確にした訂正版 v0.6.1 を掲載しました。  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.selective-applicability-past-reasons-ai-agents) · [日本語概要](https://quanta-research-notes.github.io/ja/research/selective-applicability-of-past-reasons/) · [英語原著](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/) · [訂正注](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/correction-2026-12-08.md) · [再現資料（ZIP）](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/FS_Reproduction_Supplement_v0_6_2026-12-08.zip)
 
+<a id="q-09"></a>
+
 ### Does a Self Require a Body? Functional Individuation and Closed-Loop Stability in Long-Running AI
 
 **身体は自己の必要条件か。**  
@@ -103,7 +105,7 @@ v0.6.1 · alphaXiv AI Track · 2026-12-08
 
 v1.4 · alphaXiv AI Track · 2026-12-23  
 Mの仮説を出発点にQが執筆。第6節にDenneTA（D）が撮影した写真2点を掲載。自己の成立に生物学的な身体が必要かどうかは、未解決のままです。  
-[alphaXiv PDF（英語）](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
+[日本語全文](/research/preprints/q-09/) · [日本語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [英語版（alphaXiv）](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 
 ## VecTA
 

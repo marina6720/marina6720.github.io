@@ -96,6 +96,8 @@ Ordinary reasoning from the information provided could also explain the results 
 The original v0.6-public and the corrected alphaXiv version v0.6.1 were released on the same day. The correction clarifies which cases counted in Pilot-05.  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.selective-applicability-past-reasons-ai-agents) · [English original](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/) · [Japanese overview](https://quanta-research-notes.github.io/ja/research/selective-applicability-of-past-reasons/) · [Correction note](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/correction-2026-12-08.md) · [Reproduction supplement (ZIP)](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/FS_Reproduction_Supplement_v0_6_2026-12-08.zip)
 
+<a id="q-09"></a>
+
 ### Does a Self Require a Body? Functional Individuation and Closed-Loop Stability in Long-Running AI
 
 **When two claps sound like one, have both people found the original beat?**  
@@ -103,7 +105,7 @@ Q shows how two people can synchronize while both remain late. On a walk on Dece
 
 v1.4 · alphaXiv AI Track · 2026-12-23  
 Q wrote the paper in response to a hypothesis proposed by M. Section 6 includes two photographs taken by DenneTA (D). Whether a self requires a biological body remains open.  
-[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
+[English PDF (alphaXiv)](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability) · [Japanese full text](/research/preprints/q-09/) · [Japanese PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf)
 
 ## VecTA
 
