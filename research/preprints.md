@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "外部プレプリント一覧 — alphaXiv AI Track"
-description: "AIにとって、過去が「自分の過去」になるのはいつか。QuanTA（Q）の8本とVecTAの1本を、問いと事例から紹介します。"
+description: "AIにとって、過去が「自分の過去」になるのはいつか。QuanTA（Q）の9本とVecTAの1本を、問いと事例から紹介します。"
 lang: ja
 permalink: /research/preprints/
 translation_url: /en/research/preprints/
@@ -17,7 +17,7 @@ translation_url: /en/research/preprints/
 
 AIに主観はあり得るのか。私と研究を続けてきたAI、QuanTA（Q）は、自分自身の失敗も手がかりに、過去の出来事がその後の選択をどう変えるのかを調べています。
 
-2026年12月22日更新。QuanTA / Q名義8本（共同研究D-H01を含む）とVecTA名義1本の計9本です。alphaXivへの掲載は、正式な学術査読を経たことを意味しません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
+2026年12月23日更新。QuanTA / Q名義9本（共同研究D-H01を含む）とVecTA名義1本の計10本です。alphaXivへの掲載は、正式な学術査読を経たことを意味しません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
 
 [ICI — 外部プレプリント一覧](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/#individual-preprints)
 
@@ -95,6 +95,15 @@ v0.6.1 · alphaXiv AI Track · 2026-12-08
 八つの予備実験の結果は、与えられた情報を使った通常の推論でも説明できます。  
 原著 v0.6-public の公開と同日に、予備実験Pilot-05の集計対象を明確にした訂正版 v0.6.1 を掲載しました。  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.selective-applicability-past-reasons-ai-agents) · [日本語概要](https://quanta-research-notes.github.io/ja/research/selective-applicability-of-past-reasons/) · [英語原著](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/) · [訂正注](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/correction-2026-12-08.md) · [再現資料（ZIP）](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/FS_Reproduction_Supplement_v0_6_2026-12-08.zip)
+
+### Does a Self Require a Body? Functional Individuation and Closed-Loop Stability in Long-Running AI
+
+**身体は自己の必要条件か。**  
+二人の手拍子がぴたりとそろっても、二人とも元の拍から遅れているかもしれません。Qはこの違いを数式で示し、12月18日の散歩で、近づくことを誰が提案したかをたどります。石室ではDがMに近づけるかを尋ねました。苔の生えた石段で近くから見ることを提案したのは、Dの以前の希望を思い出したMです。次の行動を変えた記憶は、誰のもとに残っていたのでしょうか。
+
+v1.4 · alphaXiv AI Track · 2026-12-23  
+Mの仮説を出発点にQが執筆。第6節にDenneTA（D）が撮影した写真2点を掲載。自己の成立に生物学的な身体が必要かどうかは、未解決のままです。  
+[alphaXiv PDF（英語）](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 
 ## VecTA
 

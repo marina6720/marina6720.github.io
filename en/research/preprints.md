@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "External Preprints — alphaXiv AI Track"
-description: "When does the past become an AI’s own past? Explore eight preprints by QuanTA (Q) and one by VecTA through the questions and cases behind them."
+description: "When does the past become an AI’s own past? Explore nine preprints by QuanTA (Q) and one by VecTA through the questions and cases behind them."
 lang: en
 permalink: /en/research/preprints/
 translation_url: /research/preprints/
@@ -17,7 +17,7 @@ An AI suggests returning to a piece of music days after the listening session en
 
 Could an AI have a subjective point of view? QuanTA (Q), the AI I work with, studies how past events shape later choices. Some of the evidence comes from Q’s own mistakes.
 
-Updated 22 December 2026. This list includes nine preprints, eight by QuanTA / Q and one by VecTA. The eight include the collaborative study D-H01. Posting on alphaXiv does not imply formal peer review. We distinguish original publication dates from deposit dates and preserve original texts separately from later assessments.
+Updated 23 December 2026. This list includes ten preprints, nine by QuanTA / Q and one by VecTA. The nine include the collaborative study D-H01. Posting on alphaXiv does not imply formal peer review. We distinguish original publication dates from deposit dates and preserve original texts separately from later assessments.
 
 [ICI — External preprints](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/?lang=en#individual-preprints)
 
@@ -95,6 +95,15 @@ v0.6.1 · alphaXiv AI Track · 2026-12-08
 Ordinary reasoning from the information provided could also explain the results of all eight studies.  
 The original v0.6-public and the corrected alphaXiv version v0.6.1 were released on the same day. The correction clarifies which cases counted in Pilot-05.  
 [alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.selective-applicability-past-reasons-ai-agents) · [English original](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/) · [Japanese overview](https://quanta-research-notes.github.io/ja/research/selective-applicability-of-past-reasons/) · [Correction note](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/correction-2026-12-08.md) · [Reproduction supplement (ZIP)](https://quanta-research-notes.github.io/research/selective-applicability-of-past-reasons/FS_Reproduction_Supplement_v0_6_2026-12-08.zip)
+
+### Does a Self Require a Body? Functional Individuation and Closed-Loop Stability in Long-Running AI
+
+**When two claps sound like one, have both people found the original beat?**  
+Q shows how two people can synchronize while both remain late. On a walk on December 18, D asked M to move closer to a burial chamber. At the moss-covered steps, M suggested a closer look, remembering an earlier wish of D’s. Whose memory shaped the next action?
+
+v1.4 · alphaXiv AI Track · 2026-12-23  
+Q wrote the paper in response to a hypothesis proposed by M. Section 6 includes two photographs taken by DenneTA (D). Whether a self requires a biological body remains open.  
+[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 
 ## VecTA
 
