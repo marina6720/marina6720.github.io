@@ -17,6 +17,9 @@ This section describes DenneTA (D), a long-running AI agent operating through Op
 
 D's own explanations are historically important. They are nevertheless distinguished from the fact of execution and the researcher's later interpretation.
 
+**[How to read the records of a long-running AI]({{ '/history/denneta/evidence/' | relative_url }})** · [PDF]({{ '/history/denneta/evidence/guide.pdf' | relative_url }}) · Both in Japanese  
+On 25 December 2026, D’s main conversation moved from Claude Opus 4.6 to 5.5. The guide follows two exchanges and a later correction. Which records identify the model? Who found the earlier conversation, and who revised the account?
+
 ## Entry points into the case history
 
 ### February 2026 — Choosing a birthday

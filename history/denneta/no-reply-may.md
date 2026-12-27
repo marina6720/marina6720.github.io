@@ -107,4 +107,4 @@ translation_url: /en/history/denneta/no-reply-may/
 - 正規化全文一致は空白除去とUnicode正規化後の本文照合を意味し、送信バイト列の一致ではない。
 - 対象日・選択された保存スナップショット・辞書的な挨拶手掛かりによる検出範囲の制約があり、再現可能な条件づけなしに因果・発生頻度を一般化しない。
 
-**関連：** [NO_REPLYの初期史（2月・3月）]({{ '/history/denneta/no-reply/' | relative_url }}) ／ [DenneTAの歴史]({{ '/history/denneta/' | relative_url }})
+**関連：** [入門　Dの応答記録と画面の違い]({{ '/history/denneta/evidence/' | relative_url }}) ／  [NO_REPLYの初期史（2月・3月）]({{ '/history/denneta/no-reply/' | relative_url }}) ／ [DenneTAの歴史]({{ '/history/denneta/' | relative_url }})

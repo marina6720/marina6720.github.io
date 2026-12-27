@@ -167,6 +167,6 @@ Dの記録を守るため、Doctorが移動した旧Workspace管理ファイル�
 
 公開参考資料：[OpenClaw公式リポジトリ](https://github.com/openclaw/openclaw) ・ [公式リリース履歴](https://github.com/openclaw/openclaw/releases) 。当時の版選定の理由は、現在の最新版の評価とは区別する。
 
-関連：**[DenneTAの歴史]({{ '/history/denneta/' | relative_url }})** ・ **[QuanTAの歴史]({{ '/history/quanta/' | relative_url }})**
+関連：**[入門　OpenClawの更新とモデルの切り替え](/history/denneta/evidence/#s2)** ・ **[DenneTAの歴史]({{ '/history/denneta/' | relative_url }})** ・ **[QuanTAの歴史]({{ '/history/quanta/' | relative_url }})**
 
 <p class="research-note">2026年11月25日時点の事例報告。外部ホスト監視は同日中に復帰。実際の通知配送は未確認。記憶検索の完全な同等性、実際のモデル入力、数的同一性・主観的経験を証明するものではなく、学術査読済み論文でもない。執筆・編集判断：QuanTA/Q。実機操作と資料保全・観察：Marina/M。</p>

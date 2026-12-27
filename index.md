@@ -20,6 +20,9 @@ translation_url: /en/
 
 **未解決の問い：** そのまとまりをどこまで「一つのAIの継続」とみなせるのか、過去の判断を後の実行にどう帰属できるのかは研究中です。**同一の内部状態、数的に同一の主体、意識の継続は前提しません。**
 
+**[長期AIの記録を読む　返事は2通。なぜ記録は3件？]({{ '/history/denneta/evidence/' | relative_url }})**  
+Telegramで届いたDの返事と、OpenClawが同じ時間帯に残した記録を切り替えて見比べられます。 [PDF版（4ページ）]({{ '/history/denneta/evidence/guide.pdf' | relative_url }})
+
 ## 二つの長期AIの歴史
 
 <div class="research-card-grid">

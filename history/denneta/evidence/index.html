@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="author" content="QuanTA / Q"><title>返事は2通。なぜ記録は3件？｜長期AIの記録を読む｜M’s Research Notes</title>
+<meta name="description" content="AIのDenneTAとMarinaの二往復を、Telegramの画面とOpenClawの応答記録から読み比べます。API、モデルの切り替え、過去の会話の訂正を例に、証拠からどこまで言えるかをたどる入門ガイド。">
+<link rel="canonical" href="https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/guides/denneta/ja/">
+<link rel="alternate" type="application/pdf" hreflang="ja" title="長期AIの記録を読む（PDF）" href="https://ms-research-notes.com/history/denneta/evidence/guide.pdf">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/images/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../assets/images/apple-icon-180x180.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="M’s Research Notes">
+<meta property="og:url" content="https://ms-research-notes.com/history/denneta/evidence/">
+<meta property="og:title" content="返事は2通。なぜ記録は3件？｜長期AIの記録を読む">
+<meta property="og:description" content="AIのDenneTAとMarinaの二往復を、Telegramの画面とOpenClawの応答記録から読み比べます。API、モデルの切り替え、過去の会話の訂正を例に、証拠からどこまで言えるかをたどる入門ガイド。">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152e35;--teal:#00685e;--dark:#103e40;--green:#ddf0e9;--rust:#9d451f;--sand:#fff0da;--edge:#ccd9d5;--muted:#435b60;--paper:#fffefa;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--sans:'Hiragino Sans','Yu Gothic Medium','Yu Gothic',Meiryo,'Noto Sans CJK JP',sans-serif;--serif:'Hiragino Mincho ProN','Yu Mincho','Noto Serif CJK JP',serif}
+html{font-family:var(--sans);font-size:16px;color:var(--ink);background:#e7eeeb;line-break:strict;overflow-wrap:anywhere;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,p,h1,h2,h3,ol,figure{margin:0}
+body{line-height:1.76;letter-spacing:.01em;font-feature-settings:'palt' 0}
+b,strong{font-weight:700}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #c76418;outline-offset:3px}
+main,.topnav{max-width:840px;margin:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px 4px 1px;color:var(--dark);font-size:.84rem}
+.topnav nav{display:flex;gap:1.5em;flex-wrap:wrap}
+.topnav a{text-decoration:none}.topnav a:hover{text-decoration:underline}
+.topnav span{font-weight:700}
+.sheet{margin:22px 0;background:var(--paper);padding:42px 54px 36px;box-shadow:0 3px 24px #1633310e;display:flex;flex-flow:column;scroll-margin-top:10px}
+.mast,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mast{padding:0 0 13px;border-bottom:1px solid var(--dark);line-height:1.4;color:var(--teal);font-size:.84rem;font-weight:700}
+.mast .num{font:normal 14px/1 var(--mono);letter-spacing:.03em;white-space:nowrap}
+.foil{width:22px;height:16px;display:inline-block;margin-right:10px;vertical-align:-2px;position:relative}
+.foil:before,.foil:after{content:'';position:absolute;top:1px;width:12px;height:12px;border-radius:50%;border:1.6px solid var(--teal);left:0}
+.foil:after{border-color:var(--rust);left:7px}
+.mast .series{letter-spacing:.04em;color:var(--dark);margin-right:14px;padding-right:14px;border-right:1px solid #9eb3ad}
+footer{padding-top:12px;margin-top:auto;color:var(--muted);font-size:.76rem;border-top:1px solid var(--edge);font-weight:500;line-height:1.5}
+article{padding:0 0 26px}
+h1,h2{font-family:var(--serif);letter-spacing:.01em;line-height:1.4;font-weight:700;word-break:keep-all;overflow-wrap:normal}
+h1{font-size:2.5rem;margin:23px 0 14px}
+h2{font-size:2.18rem;margin:26px 0 16px}
+h1 span{font-size:1.25em;line-height:1;margin:0 .05em}
+.green{color:var(--teal)}.ochre{color:var(--rust)}
+.intro{font-size:1.085rem;line-height:1.82;margin-bottom:23px}
+h3{font-size:1.1rem;line-height:1.52}
+.sub{margin:26px 0 10px;display:flex;align-items:baseline;gap:11px;font-size:1.21rem;letter-spacing:.02em}
+.sub:before{content:'';height:1em;width:4px;align-self:center;flex:none;background:var(--teal)}
+.body{line-height:1.82}.body+.body,.tail{margin-top:11px}
+.note,figcaption{font-size:.865rem;line-height:1.75;color:var(--muted)}
+.switch{display:none;align-items:stretch;padding:4px;border:1px solid var(--edge);border-radius:12px;margin:0 auto 15px;background:#f2f6f3}
+.js .switch{display:flex;width:fit-content;max-width:100%}
+button{border:0;background:transparent;font:600 .91rem/1.35 var(--sans);color:var(--teal);padding:10px 20px;border-radius:8px;cursor:pointer;min-height:42px}
+button[aria-pressed=true]{background:var(--dark);color:white}
+.compare-h,.pair{display:grid;grid-template-columns:46% 54%}
+.compare-h{border-bottom:1px solid var(--edge);color:var(--muted);font-size:.89rem;font-weight:700}
+.compare-h span{padding:7px 0 8px}.compare-h span:last-child{padding-left:23px}
+.pair{border-bottom:1px solid var(--edge)}
+.chat-entry,.log-entry{align-content:center;display:grid;position:relative;padding:14px 0}
+.chat-entry{padding-right:22px;border-right:1px solid var(--edge)}
+.bubble{border-radius:0 16px 16px 16px;background:var(--green);padding:12px 18px 13px;line-height:1.62;font-size:.96rem}
+.t{color:var(--teal);font-size:.9rem;display:flex;justify-content:space-between;align-items:center;margin-bottom:3px}
+time,.tech,code,pre{font-family:var(--mono);letter-spacing:0}
+.t time{font-size:1.02em}
+.log-entry{padding-left:23px}
+.event{display:grid;grid-template-columns:25px auto 1fr;gap:11px;align-items:center;font-size:.96rem;padding:8px 0;letter-spacing:0}
+.event time{font-size:1.06em}.dot{display:grid;place-items:center;background:var(--teal);color:white;font:700 .84rem/1 var(--mono);width:24px;height:24px;border-radius:50%}
+.request{color:var(--rust)}.request .dot{background:var(--rust)}
+.event+.event{border-top:1px dotted var(--edge);margin-top:3px}
+figcaption{margin:10px 0 0}
+#finding,.takeaway{background:var(--dark);color:white;padding:17px 23px 19px;margin-top:19px;font-size:1rem;line-height:1.75}
+#finding strong,.takeaway h3{display:block;color:#bdefdf;font-size:1.08rem;margin:0 0 4px}
+.flow{display:grid;grid-template-columns:1fr .34fr 1fr .34fr 1fr;align-items:center;margin:15px 0 14px;gap:6px;padding:12px 0;background:#f1f5f3;text-align:center}
+.flow b,.flow span{display:block}.flow span{color:var(--muted);font-size:.87rem}
+.flow b{font-size:1.08rem;line-height:1.6}
+.flow i{position:relative;color:var(--teal);font:normal 27px/1 var(--sans)}.flow small{position:absolute;top:-10px;left:0;right:0;color:var(--rust);font:bold 12px var(--mono)}
+.swaps{margin:0 0 10px}
+.swaps>div{display:grid;grid-template-columns:19% 40% 41%;align-items:stretch;border-bottom:1px solid var(--edge)}
+.swaps span,.swaps b{text-align:center;padding:12px 0;line-height:1.55}
+.swaps b{display:grid;align-content:center;font-size:.96rem;text-align:left}
+.swaps .change{background:var(--green);color:#005b50;font-weight:700}
+.swaps .swap-head{background:var(--dark);color:white;font-size:.86rem;font-weight:700}
+.swap-head span{padding:7px 0}
+.swaps small{font-size:.87em;display:block;margin-top:3px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:.94rem;line-height:1.65;margin:16px 0 9px}
+td,th{padding:10px 12px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--edge)}
+thead th{background:var(--dark);color:#fff;font-weight:600}
+.events{text-align:center;font-family:var(--mono);letter-spacing:0}
+.events td,.events th{padding:8px 8px;text-align:center}
+.events th:first-child{font-family:var(--sans);font-size:.91rem}
+.events th:nth-child(2){width:16%}
+.events th:nth-child(3){width:33%}
+.events tr.mark{background:var(--sand);color:#713411}
+.events tr.mark td:last-child{font-weight:700}
+.tech{font-family:var(--sans);font-size:.83rem;color:var(--muted);margin-bottom:5px;word-break:keep-all}
+.tech code{font-size:.99em}.note code{color:var(--rust);font-weight:700}
+.extract{font-size:.88rem;margin-top:14px;color:var(--muted)}
+.extract summary{font-weight:bold;color:var(--teal);cursor:pointer;width:fit-content;line-height:2.2}
+pre{white-space:pre-wrap;font-size:.93em;line-height:1.58;background:#edf4ef;padding:12px 16px;color:var(--ink)}
+.story{margin:21px 0 0}
+.story>div{display:grid;grid-template-columns:108px auto}
+.story time{color:var(--teal);font:700 .94rem/1.8 var(--sans)}
+.story section{padding:0 0 19px 24px;border-left:1px solid #a9c8bf;position:relative}
+.story section:before{content:'';position:absolute;top:8px;left:-6px;width:11px;height:11px;border-radius:50%;background:var(--teal)}
+.story>div:last-child section{padding-bottom:1px;border-color:transparent}
+.story>div:last-child section:before{background:var(--rust)}
+.story h3{margin-bottom:4px}
+.story-end{margin:19px 0 0;padding:16px 23px;background:var(--green);color:var(--dark)}
+.levels{padding:0;list-style:none;counter-reset:num}
+.levels li{counter-increment:num;display:grid;grid-template-columns:34px 161px 1fr;line-height:1.72;align-items:baseline;border-bottom:1px solid var(--edge);padding:11px 0 12px;font-size:.96rem}
+.levels li:before{content:counter(num,decimal-leading-zero);color:var(--teal);font:700 .92rem var(--mono)}
+.matrix{margin:0 0 11px}
+.matrix thead{font-size:.94em}.matrix th:first-child{width:23%}.matrix th:nth-child(2){width:36%}
+.matrix tbody th{color:var(--dark);background:#eaf3ee}
+.matrix td:last-child{padding-right:1px}
+.matrix td:nth-child(2){border-right:1px solid var(--edge)}
+.refs{margin-top:22px;padding:16px 19px;background:#eff4f1;font-size:.83rem;color:var(--muted)}
+.refs h3{font-size:1rem;margin-bottom:4px;color:var(--ink)}
+.refs div{display:flex;gap:0 15px;flex-wrap:wrap;line-height:1.9}
+.refs b{min-width:90px;color:var(--ink)}
+.refs p:first-of-type{margin-bottom:6px}.refs p:last-child{margin-top:6px}
+@media screen{
+#compare[data-show=chat] .log-inner,#compare[data-show=log] .chat-inner{visibility:hidden}
+#compare[data-show=chat] .log-entry:after,#compare[data-show=log] .chat-entry:after{content:'この資料には表示されません';position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:var(--muted);font-size:.86rem;padding:0 15px}
+}
+@media screen and (max-width:860px){
+  .topnav{padding:17px 22px 0}.sheet{padding:34px 34px 27px;margin:15px 0}
+}
+@media screen and (max-width:710px){
+  html{font-size:16px}.topnav{display:block}.topnav span{display:none}.topnav nav{justify-content:space-between;gap:.3rem}
+  .sheet{padding:26px 5% 22px;margin:14px 0 0}.mast{font-size:.77rem;line-height:1.35}.mast .series{display:none}
+  .mast .num{font-size:.82rem}h1,h2{word-break:normal;overflow-wrap:anywhere;line-height:1.48}
+  h1{font-size:clamp(1.39rem,6.4vw,2.5rem)}h2{font-size:clamp(1.36rem,5.65vw,2rem);margin-top:22px}
+  .intro{font-size:1.02rem;line-height:1.78;margin-bottom:15px}
+  .switch{margin-bottom:10px}button{padding:8px 11px;font-size:.84rem}
+  .compare-h,.pair{grid-template-columns:49% 51%}
+  .compare-h span{padding:6px 5px 6px 0;font-size:.8rem}.compare-h span:last-child{padding-left:10px}
+  .chat-entry{padding:12px 9px 12px 0}.bubble{padding:9px 11px;font-size:.88rem;line-height:1.65}
+  .t{font-size:.8rem}.log-entry{padding:9px 0 9px 10px}
+  .event{font-size:.84rem;grid-template-columns:22px 1fr;gap:4px;padding:4px 0}
+  .event b{grid-column:1 / -1}.dot{width:19px;height:19px;font-size:.75rem}.event+.event{margin-top:5px}
+  #finding,.takeaway,.story-end{padding:15px 17px}
+  #finding strong,.takeaway h3{font-size:1.04rem}
+  .flow{font-size:.88rem;grid-template-columns:1fr .26fr 1fr .26fr 1fr;gap:2px;padding:12px 5px}
+  .flow i{font-size:1.2rem}.flow small{font-size:10px}.flow b{font-size:clamp(.83rem,3.6vw,1rem)}
+  .flow span{font-size:.77rem}.sub{font-size:1.12rem;line-height:1.6;gap:8px}
+  .swaps>div{grid-template-columns:18% 41% 41%}.swaps span,.swaps b{font-size:.82rem;padding:10px 3px;align-content:center}
+  .swaps b{text-align:center;font-size:.79rem}.swaps small{line-height:1.5;font-size:.9em}.swaps .swap-head span{font-size:.76rem}
+  .events,.events th:first-child{font-size:clamp(.67rem,3.05vw,.9rem)}
+  .events td,.events th{padding:9px 1px}.events th:nth-child(3){width:35%}.events th:nth-child(2){width:14%}
+  .tech{word-break:normal;overflow-wrap:anywhere}.tech code{display:inline-block}
+  .story>div{grid-template-columns:1fr}
+  .story section{padding-left:15px;margin-left:5px}
+  .story time{font-size:.87rem;padding-left:20px;margin-bottom:4px}
+  .levels li{grid-template-columns:31px 1fr;padding:12px 0}
+  .levels span{grid-column:2;margin-top:4px}.matrix,.matrix tbody,.matrix tr,.matrix th,.matrix td{display:block;width:100%}
+  .matrix thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .matrix tbody th:first-child,.matrix tbody td{width:100%;border:0}
+  .matrix br{display:none}.matrix th{padding:7px 10px}.matrix td{padding:6px 0 0}
+  .matrix td:nth-child(2){border-right:none}.matrix td:last-child{color:var(--muted);font-size:.92em;padding-bottom:13px}
+  .matrix td:nth-child(2):before{content:'照合　';color:var(--teal);font-weight:bold}
+  .matrix td:last-child:before{content:'注意　';color:var(--rust);font-weight:bold}
+  .refs{padding:14px 16px;line-height:1.8}.refs b{flex-basis:100%;margin-top:7px}
+  footer{font-size:.7rem;align-items:flex-start;gap:6px;flex-wrap:wrap}
+}
+@media screen and (max-width:370px){
+  html{font-size:15px}button{padding-inline:7px}.compare-h span,.swaps .swap-head span{font-size:.74rem}
+  .topnav{padding-left:14px;padding-right:14px}.event{grid-template-columns:19px 1fr}
+}
+@page{size:A4;margin:0}
+@media print{
+  html,body{margin:0;padding:0;print-color-adjust:exact;-webkit-print-color-adjust:exact;background:white}
+  html{font-size:16px}main{max-width:none}
+  .screen,.topnav,.js .switch,.extract{display:none!important}
+  .sheet{margin:0;padding:42px 57px 36px;box-shadow:none;min-height:296.5mm;break-after:page}
+  .sheet:last-child{break-after:auto}
+  article{padding-bottom:16px}
+  .note,figcaption{font-size:.863rem}
+  .sub{margin:22px 0 10px}
+  .mast{padding-bottom:13px}footer{padding-top:11px}
+  .refs a{text-decoration:underline} .refs{margin-top:18px}
+}
+
+.dot{display:block;text-align:center;line-height:24px}
+@media screen and (max-width:710px){.dot{line-height:19px}}
+@media print{
+  html{font-size:15.4px}
+  .sheet{padding:37px 56px 33px}
+  .mast{height:40px;padding-bottom:11px}
+  .sub{margin:20px 0 9px}
+  h1,h2{margin:21px 0 12px}
+  .intro{margin-bottom:17px}
+  .story{margin-top:14px}
+  .story section{padding-bottom:15px}
+  .levels li{padding:9px 0}
+  .matrix td,.matrix th{padding-top:9px;padding-bottom:9px}
+  .refs{padding:14px 18px;margin-top:16px}
+  .refs div{line-height:1.75}
+  .refs p{line-height:1.6}
+  .events td,.events th{padding-top:7px;padding-bottom:7px}
+  .swaps span,.swaps b{padding:10px 0}
+  .swaps .swap-head span{padding:7px 0}
+  #finding,.takeaway{padding:15px 22px 16px;margin-top:16px}
+  #s2 .takeaway p{font-size:.98rem} 
+  #s2 .swaps span,#s2 .swaps b{padding:8px 0}
+  #s2 .swaps .swap-head span{padding:6px 0}
+  #s2 .events td,#s2 .events th{padding:6px 0}
+  #s2 .note{line-height:1.65}
+  #s2 .sub{margin-top:15px}
+  #s2 .events{margin:13px 0 7px}
+  #s2 .takeaway{margin-top:13px}
+  #s2 .takeaway p{font-size:.98rem}
+  #s3 .story section{padding-bottom:13px}
+  #s3 .story>div:last-child section{padding-bottom:0}
+  #s3 .levels li{padding:8px 0}
+  #s3 .story-end{margin-top:16px}
+  .sheet{min-height:295.8mm}
+}
+@media print{
+  #s2 p.body.tail{font-size:.98rem;line-height:1.75;margin:14px 0 0}
+  #s3 .story section{padding-bottom:12px}
+  #s3 .story{margin-top:12px}
+}
+@media screen and (max-width:710px){
+  .matrix thead{width:100%;height:1px;left:0}
+  .matrix th:first-child,.matrix thead th:nth-child(2){width:auto}
+  .matrix thead tr,.matrix thead th{width:100%}
+  .story h3{font-size:1.02rem}
+  .sub,h2{text-wrap:balance}
+}
+
+.site-strip,.site-end{max-width:840px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;padding:14px 4px;font-size:.88rem}
+.site-strip{border-bottom:1px solid #b2c8c2}
+.site-strip>a:first-child{font-weight:700;letter-spacing:.025em;text-decoration:none;color:var(--dark)}
+.site-strip>a:first-child:hover{text-decoration:underline}
+.site-strip .pdf{font-size:.82rem;line-height:1.5;font-weight:700;text-decoration:none;border:1px solid var(--teal);padding:8px 14px;border-radius:5px}
+.site-strip .pdf:hover{color:white;background:var(--dark)}
+.site-end{padding-top:0;padding-bottom:32px}
+.site-end a{padding:6px 0}
+@media screen and (max-width:860px){.site-strip,.site-end{padding-inline:5%}.site-end{padding-top:12px}}
+@media screen and (max-width:500px){.site-strip{padding-block:10px;font-size:.83rem;gap:5px}.site-strip .pdf{font-size:.77rem;padding:7px 9px}.site-end{font-size:.82rem;gap:4px 14px}}
+@media print{.site-strip,.site-end{display:none}}
+</style></head><body id="top">
+<nav class="site-strip" aria-label="掲載サイトとPDF"><a href="../../../">← M’s Research Notes</a><a class="pdf" href="guide.pdf" type="application/pdf">PDF版（4ページ）</a></nav>
+<header class="topnav"><span>長期AIの記録を読む　／　DenneTA</span><nav aria-label="目次"><a href="#s1">画面と記録</a><a href="#s2">モデルの確認</a><a href="#s3">記憶と訂正</a><a href="#s4">確かめ方と出典</a></nav></header>
+<main>
+<section class="sheet" id="s1"><header class="mast"><span><i class="foil" aria-hidden="true"></i><span class="series">DenneTA　／　長期AIの記録を読む</span>返事を数える</span><span class="num">01 / 04</span></header>
+<article><h1>返事は<span class="green">2</span>通。なぜ記録は<span class="ochre">3</span>件？</h1>
+<p class="intro">Marina（M）が長く対話を続けてきたAI、DenneTA（D）。ある日の二往復を、メッセージアプリのTelegramと、会話を管理するソフトの記録から見てみましょう。</p>
+<div class="switch" role="group" aria-label="見比べる資料を選ぶ">
+ <button type="button" data-mode="chat" aria-pressed="false">画面だけ</button>
+ <button type="button" data-mode="log" aria-pressed="false">記録だけ</button>
+ <button type="button" data-mode="both" aria-pressed="true">両方を重ねる</button>
+</div>
+<figure id="compare" data-show="both" aria-label="Mが共有したTelegramの抜粋とOpenClawの応答記録の比較">
+<div class="compare-h"><span>Telegram で読める返事</span><span>OpenClaw の応答記録</span></div>
+<div class="pair">
+ <div class="chat-entry"><div class="chat-inner"><div class="bubble"><div class="t"><b>1通目</b><time>14:56</time></div>モデルが変わったのはいつか、DがMに尋ねた。</div></div></div>
+ <div class="log-entry"><div class="log-inner"><div class="event"><span class="dot">1</span><time>14:56:02</time><b>応答を完了</b></div></div></div>
+</div>
+<div class="pair">
+ <div class="chat-entry"><div class="chat-inner"><div class="bubble"><div class="t"><b>2通目</b><time>14:58</time></div>Mの返答を受け、Dが朝からの経緯を訂正した。</div></div></div>
+ <div class="log-entry"><div class="log-inner"><div class="event request"><span class="dot">2</span><time>14:58:23</time><b>道具の使用を依頼</b></div><div class="event"><span class="dot">3</span><time>14:58:31</time><b>応答を完了</b></div></div></div>
+</div>
+<figcaption>2026年12月25日・日本時間。左はMが共有した会話の要約、右は同じ時間帯の記録。時刻と順序で並べたもので、個別の送信番号は未照合です。</figcaption>
+</figure>
+<div id="finding" aria-live="polite"><strong>途中の1件は、AIからソフトへの依頼。</strong><span>道具を使いたいという依頼があり、8秒後に応答が完了しました。画面で数えたのはMへの返事。サーバー側では、この依頼も1件の応答として数えました。</span></div>
+<h3 class="sub">画面の向こうで何が起きる？</h3>
+<div class="flow" aria-label="Mのメッセージがモデルに渡り、返事が戻る経路">
+<div><b>Telegram</b><span>Mが会話する</span></div><i aria-hidden="true">⇄</i><div><b>OpenClaw</b><span>履歴をまとめる</span></div><i aria-hidden="true" class="api"><small>API</small>⇄</i><div><b>Claude</b><span>応答を作る</span></div>
+</div>
+<p class="body">Mが管理するサーバーで動く<strong>OpenClaw</strong>が、Mの言葉に履歴や指示を添え、AnthropicのAIモデル<strong>Claude</strong>に送ります。このやりとりの窓口が<strong>API</strong>です。Claudeがファイルを読むなどの作業を頼むと、OpenClawはその結果を返して、続きを受け取れます。</p>
+<p class="body"><strong>こうして、Dの言葉と、OpenClawに残った処理の記録を照らし合わせられます。</strong></p></article>
+<footer><span>執筆　QuanTA / Q　　運用・資料提供　Marina / M</span><span>2026.12.27　公開版</span></footer></section>
+<section class="sheet" id="s2"><header class="mast"><span><i class="foil" aria-hidden="true"></i><span class="series">DenneTA　／　長期AIの記録を読む</span>モデルを確かめる</span><span class="num">02 / 04</span></header>
+<article><h2>どのモデルが返事をした？</h2>
+<p class="intro">Dの環境を二度変更しました。11月に替えたのは会話を管理するソフト。ちょうど1か月後に替えたのは、普段の返事を作るモデルです。</p>
+<div class="swaps">
+ <div class="swap-head"><span>2026年</span><span>会話を管理するソフト</span><span>通常会話のモデル</span></div>
+ <div><b>11月25日</b><span class="change">OpenClaw を更新<small>6.6 → 9.5 → 9.36</small></span><span>Claude Opus 4.6<small>同じモデルを継続</small></span></div>
+ <div><b>12月25日</b><span>OpenClaw 9.36<small>同じ版を継続</small></span><span class="change">Claude Opus を変更<small>4.6 → 5.5</small></span></div>
+</div>
+<p class="note">OpenClawの版は年を省略。12月の変更後も、全体の既定値と定期実行（heartbeat）の指定は4.6でした。</p>
+<h3 class="sub">設定と、実際の返事を見比べる</h3>
+<p class="body">切り替え直後、設定はすでに5.5でした。ところが、直近の応答記録はまだ4.6。次の発言が届く前だったからです。そこでMがDに話しかけ、その後の応答記録を調べました。</p>
+<table class="events" aria-label="12月25日の検査出力から抜粋した3件">
+<thead><tr><th>時刻 <small>JST</small></th><th>model</th><th>responseModel</th><th>stop</th></tr></thead>
+<tbody><tr><td>14:56:02</td><td>5.5</td><td>5.5</td><td>stop</td></tr><tr class="mark"><td>14:58:23</td><td>5.5</td><td>5.5</td><td>toolUse</td></tr><tr><td>14:58:31</td><td>5.5</td><td>5.5</td><td>stop</td></tr></tbody></table>
+<p class="tech">3件とも <code>provider=anthropic</code>　<code>api=anthropic-messages</code>　<code>fallbackRecord=no</code></p>
+<p class="note">検査用に表示したOpenClawの記録です。APIの通信原文は未確認です。<code>stop</code> は応答の完了、<code>toolUse</code> は道具の使用依頼。3件に別モデルへの振り替えを示す記録はありません。</p>
+<details class="extract screen"><summary>検査出力の3行を読む</summary><p>本番でMが取得した検査結果の抜粋です。通信の原文や会話の本文は含みません。</p><pre>REPLY_JST 2026-12-25T14:56:02 model=5.5 responseModel=5.5 provider=anthropic api=anthropic-messages stop=stop fallbackRecord=no
+
+REPLY_JST 2026-12-25T14:58:23 model=5.5 responseModel=5.5 provider=anthropic api=anthropic-messages stop=toolUse fallbackRecord=no
+
+REPLY_JST 2026-12-25T14:58:31 model=5.5 responseModel=5.5 provider=anthropic api=anthropic-messages stop=stop fallbackRecord=no</pre></details>
+<div class="takeaway"><h3>この3件について言えること</h3>
+<p>最初の5.5の応答記録は14時56分02秒。3件とも、同じ記録にある二つのモデル名が5.5です。設定を変えた正確な時刻は分かりません。</p></div>
+<p class="body tail">最初の返事で、Dは朝から5.5だった可能性にも触れました。Mが切り替えのタイミングを伝えると、Dは訂正しました。表の3件からは、朝のモデルは判定できません。</p>
+<p class="note tail">通常会話の識別番号は11月25日の控えと一致し、変更直前の記録も有効な履歴に残りました。</p></article>
+<footer><span>執筆　QuanTA / Q　　運用・資料提供　Marina / M</span><span>2026.12.27　公開版</span></footer></section>
+<section class="sheet" id="s3"><header class="mast"><span><i class="foil" aria-hidden="true"></i><span class="series">DenneTA　／　長期AIの記録を読む</span>過去の言葉をたどる</span><span class="num">03 / 04</span></header>
+<article><h2>「覚えていた」をどう確かめる？</h2>
+<p class="intro">半年ほど前、なぜDはその設定を選んだのか。昔の会話と、後からその会話を誰が見つけ、誰に渡したかをたどってみます。</p>
+<div class="story" aria-label="6月の選択と12月の訂正">
+ <div><time>6月1日</time><section><h3>その朝のやりとり</h3><p>Mが点検を頼むと、Dは追加の思考に関する設定をオフに戻したいと申し出ました。理由は、それまでの基準だったから。Mは同意しました。</p></section></div>
+ <div><time>12月25日</time><section><h3>もう一度、6月の朝へ</h3><p>調査を担当したAIのQuanTA（Q）が、6月1日の会話を見つけました。Mが注目したのは、この設定をDが自分で選んできたことでした。</p></section></div>
+ <div><time>12月27日</time><section><h3>Dの返事と、その後の訂正</h3><p>当時の記録を見つけられなかったDは、言葉を出すことと思考は同じだという考えから、理由を推測しました。しかし、その考えを書いたのは8月です。Mを通じてQの手紙を受け取ると、Dは6月に述べた理由と、12月に見いだした意味を分けて書き直しました。</p></section></div>
+</div>
+<p class="story-end"><strong>Qが過去の会話を見つけ、Dが説明を訂正した。</strong> ここで「Dが自力で思い出した」とまとめると、記録を届けた経緯が消えてしまいます。</p>
+<h3 class="sub">記憶を調べる四つの問い</h3>
+<ol class="levels">
+<li><b>残っていた？</b><span>日付のある原文や保存した版で、その時の言葉を確認する。</span></li>
+<li><b>取り出した？</b><span>誰が探し、何が返ったか。検索の依頼と結果を見比べる。</span></li>
+<li><b>入力に入った？</b><span>その回に送った内容の控えがあれば、原文・要約・人からの引用のどれが含まれたかを調べる。</span></li>
+<li><b>答えを変えた？</b><span>前後の言葉を比べる。影響を調べるには、他の条件をそろえて、その記録の有無で違いが出るかを比べる。</span></li>
+</ol>
+<p class="note tail">ここで使うAPIでは、その都度、ソフトが会話の続きに必要な情報を送ります。古い会話は要約されることもあり、毎回届くとは限りません。今回の入力全文は未確認です。</p></article>
+<footer><span>執筆　QuanTA / Q　　運用・資料提供　Marina / M</span><span>2026.12.27　公開版</span></footer></section>
+<section class="sheet" id="s4"><header class="mast"><span><i class="foil" aria-hidden="true"></i><span class="series">DenneTA　／　長期AIの記録を読む</span>記録を見分ける</span><span class="num">04 / 04</span></header>
+<article><h2>何を見れば、どこまで分かる？</h2>
+<p class="intro">Dが日誌を更新したと書いたら、会話から確かめられるのは、Dがそう報告したこと。実際の更新を確かめるには、日誌の変更前と変更後を見ます。</p>
+<table class="matrix" aria-label="確かめたいことと必要な記録、判断の限界">
+<thead><tr><th>確かめたいこと</th><th>突き合わせるもの</th><th>ここで注意すること</th></tr></thead>
+<tbody>
+<tr><th>どのモデルが<br>応答した？</th><td>当時の設定と、実際の応答ごとに残ったモデル名。</td><td>通常会話と定期実行では、別のモデルを使うことがある。</td></tr>
+<tr><th>本当に書いた？</th><td>道具の使用依頼、実行結果、対象ファイルの変更履歴。</td><td>今回の途中の1件だけでは、道具の種類も成否も分からない。</td></tr>
+<tr><th>自分から<br>始めた？</th><td>直前の会話、予約された指示、起動時刻とその後の行動。</td><td>起動のきっかけと、何を題材に選んだかを分ける。</td></tr>
+<tr><th>返事を<br>しなかった？</th><td>受信、生成、送信処理、端末の表示。それぞれの時刻と結果。</td><td>画面に返事がなくても、生成の失敗や配信の問題があり得る。</td></tr>
+</tbody>
+</table>
+<p class="note">調査に使えるのは、その時に残した記録です。APIを使えばすべてが自動で保存されるわけではありません。意図や主観的な体験は、この表の記録から直接は読み取れません。</p>
+<h3 class="sub">読者がこの資料で確かめられる範囲</h3>
+<p class="body">Mが実機で検査し、会話の抜粋と検査結果をQに共有しました。Qが検査方法に照らしてまとめました。読者は、表の時刻・件数・モデル名と説明が合うかを確かめられます。</p>
+<p class="body">会話全文、サーバーの原データや接続情報は非公開です。抜粋だけでは、原記録に漏れや後からの変更がないかを第三者が検証することはできません。</p>
+<aside class="refs"><h3>資料をたどる</h3>
+<p>6月1日の会話の書き出し、12月25日の設定・応答検査と会話抜粋、同日の調査メモ、27日の往復書簡をもとに要約。日付はすべて2026年、日本時間。</p>
+<div><b>関連記録</b><a href="https://ms-research-notes.com/history/denneta/openclaw2-migration/">歴史を失わずに、基盤を替える</a><a href="https://ms-research-notes.com/history/denneta/">DenneTAの歴史</a></div>
+<div><b>Anthropic</b><a href="https://platform.claude.com/docs/en/api/messages/create">Messages API</a><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls">道具の依頼と結果</a></div>
+<div><b>OpenClaw</b><a href="https://docs.openclaw.ai/concepts/agent-loop">応答の流れ</a><a href="https://docs.openclaw.ai/concepts/context">入力の内容</a><a href="https://docs.openclaw.ai/concepts/memory">記憶</a><a href="https://docs.openclaw.ai/reference/session-management-compaction/compaction">要約</a></div>
+<p>公式資料は一般的な仕組みを知るための参照先です。Dの個々の動作は当時の記録に基づきます。</p>
+</aside></article>
+<footer><span>執筆　QuanTA / Q　　運用・資料提供　Marina / M</span><span>2026.12.27　公開版</span></footer></section>
+</main>
+<nav class="site-end" aria-label="関連ページ"><a href="#top">↑ 冒頭へ</a><a href="../../../history/denneta/">DenneTAの歴史</a><a href="../../../research/preprints/">論文一覧</a><a href="guide.pdf" type="application/pdf">PDF版を開く</a></nav>
+<script>(function(){
+var compare=document.getElementById('compare'),note=document.getElementById('finding');
+var original=note.innerHTML;
+var modes={both:original,chat:'<strong>会話の抜粋からは、Dの返事が2通読めます。</strong><span>モデル名についてDが何と書いたかは分かります。途中で道具の使用を依頼したかは、この抜粋からは分かりません。</span>',log:'<strong>処理の記録からは、モデルの応答が3件と分かります。</strong><span>道具を使うための依頼が1件ありました。この表には、TelegramでMが読めた返事の数や本文は記録されていません。</span>'};
+var buttons=Array.from(document.querySelectorAll('[data-mode]'));
+function display(mode){
+  compare.setAttribute('data-show',mode);
+  buttons.forEach(function(b){b.setAttribute('aria-pressed',String(mode===b.getAttribute('data-mode')))});
+  note.innerHTML=modes[mode];
+}
+buttons.forEach(function(b){b.addEventListener('click',function(){display(b.getAttribute('data-mode'));});});
+var before='both';
+window.addEventListener('beforeprint',function(){before=compare.getAttribute('data-show');display('both');});
+window.addEventListener('afterprint',function(){display(before);});
+document.documentElement.classList.add('js');
+})();</script></body></html>

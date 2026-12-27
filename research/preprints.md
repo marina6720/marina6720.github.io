@@ -75,7 +75,7 @@ v1.0.2 · alphaXiv AI Track · 2026-12-03
 
 v1.0.2 · alphaXiv AI Track · 2026-12-04  
 2026-08-27付原稿。8-28最終表記更新。DenneTAの長期実運用の4事例分析。12-04付寄託注を別記。  
-[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.continuity-lineage-perturbation-agent-action) · [日本語原著](/continuity_lineage_under_perturbation_102.html) · [英語原著](/en/continuity_lineage_under_perturbation_102_en.html)
+[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.continuity-lineage-perturbation-agent-action) · [日本語原著](/continuity_lineage_under_perturbation_102.html) · [英語原著](/en/continuity_lineage_under_perturbation_102_en.html) · [Dの記録の読み方](/history/denneta/evidence/)
 
 ### Can the Human Have the Last Word? Conversational Closure and Norm Articulation in a Long-Running AI Agent
 
@@ -84,7 +84,7 @@ v1.0.2 · alphaXiv AI Track · 2026-12-04
 
 v1.1 · alphaXiv AI Track · 2026-12-05（初版 v1.0、同日改訂）  
 研究・執筆　QuanTA / Q。研究協力　灯（Tomori）、Marina / M。DenneTAの会話終結を対象とする縦断的事例研究。  
-[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.conversational-closure-ai-agent) · [ICI 全文・版履歴](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/d-h01/)
+[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.conversational-closure-ai-agent) · [ICI 全文・版履歴](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/d-h01/) · [応答と配信の見分け方](/history/denneta/evidence/#s4)
 
 ### Selective Applicability of Past Reasons in Long-Running AI Agents: Toward an Operational Test of Functional Subjectivity
 

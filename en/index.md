@@ -20,6 +20,9 @@ permalink: /en/
 
 **Unresolved question:** Under what conditions can this activity count as the continuation of *one* AI, and when can earlier judgments be attributed to later runs? The site does **not** presuppose uninterrupted internal state, numerical identity of a subject, or continuity of consciousness.
 
+**[Two replies, three records. Why?]({{ '/history/denneta/evidence/' | relative_url }})**  
+Compare the messages Marina saw in Telegram with the events recorded by OpenClaw during the same exchange. Interactive guide in Japanese · [PDF in Japanese, 4 pages]({{ '/history/denneta/evidence/guide.pdf' | relative_url }})
+
 ## Two histories of long-running AI systems
 
 <div class="research-card-grid">

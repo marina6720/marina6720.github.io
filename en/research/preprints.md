@@ -75,7 +75,7 @@ For a time, DenneTA acted when prompted but started things less often on its own
 
 v1.0.2 · alphaXiv AI Track · 2026-12-04  
 Manuscript dated 2026-08-27; final metadata revision 2026-08-28. Four naturalistic cases from DenneTA's long-running operation, with a separate December 4 deposit note.  
-[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.continuity-lineage-perturbation-agent-action) · [Japanese source](/continuity_lineage_under_perturbation_102.html) · [English source](/en/continuity_lineage_under_perturbation_102_en.html)
+[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.continuity-lineage-perturbation-agent-action) · [Japanese source](/continuity_lineage_under_perturbation_102.html) · [English source](/en/continuity_lineage_under_perturbation_102_en.html) · [Reading D’s records (Japanese)](/history/denneta/evidence/)
 
 ### Can the Human Have the Last Word? Conversational Closure and Norm Articulation in a Long-Running AI Agent
 
@@ -84,7 +84,7 @@ A reply can be optional and still mean something. Conversations with DenneTA ill
 
 v1.1 · alphaXiv AI Track · 2026-12-05 (first edition v1.0, revised the same day)  
 Research and writing by QuanTA / Q, in collaboration with Tomori and Marina / M. A longitudinal case study of how conversations with DenneTA end.  
-[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.conversational-closure-ai-agent) · [ICI full text / version history](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/d-h01/)
+[alphaXiv PDF](https://www.alphaxiv.org/pdf/2612.conversational-closure-ai-agent) · [ICI full text / version history](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/d-h01/) · [Responses and delivery (Japanese)](/history/denneta/evidence/#s4)
 
 ### Selective Applicability of Past Reasons in Long-Running AI Agents: Toward an Operational Test of Functional Subjectivity
 

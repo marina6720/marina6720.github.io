@@ -293,4 +293,4 @@ Faroの指摘を受け、当時のOpenClawの公開ソースを検査した。D�
 
 **2026年11月17日構成改訂：** 冒頭を三点に整理し、誕生日の自己史を独立した記事へ移設した。実験結果・証拠の判定は変更しない。旧文はGit履歴に残る。
 
-**関連：**[DenneTAの誕生日の経緯]({{ '/history/denneta/birthday/' | relative_url }}) ／  [DenneTAの歴史へ戻る]({{ '/history/denneta/' | relative_url }}) ／ [長期AI研究の入口]({{ '/' | relative_url }}) ／ [SLRの変遷]({{ '/research/slr-evolution/' | relative_url }})
+**関連：** [入門　Dの応答記録と画面の違い]({{ '/history/denneta/evidence/' | relative_url }}) ／ [DenneTAの誕生日の経緯]({{ '/history/denneta/birthday/' | relative_url }}) ／  [DenneTAの歴史へ戻る]({{ '/history/denneta/' | relative_url }}) ／ [長期AI研究の入口]({{ '/' | relative_url }}) ／ [SLRの変遷]({{ '/research/slr-evolution/' | relative_url }})
