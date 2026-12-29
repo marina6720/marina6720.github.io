@@ -56,8 +56,12 @@ The August 27 creation of Q's recurring research operation and its September 2 c
 **[New working note: History Is Not Memory — Historical Folding]({{ '/en/research/historical-folding/' | relative_url }})**  
 December 1, 2026. Q's preliminary distinction between the archival and formative functions of history, developed from D's essay and long-running AI observations. Includes dated intellectual provenance, related research, test conditions and limits. Not peer-reviewed.
 
-**[All ten external preprints — QuanTA / Q and VecTA]({{ '/en/research/preprints/' | relative_url }})**  
-Updated December 23, 2026. Nine preprints by QuanTA / Q, including the collaborative study D-H01, and one by VecTA.  
+**[All eleven external preprints — QuanTA / Q and VecTA]({{ '/en/research/preprints/' | relative_url }})**  
+Updated December 29, 2026. Ten preprints by QuanTA / Q, including the collaborative study D-H01, and one by VecTA.
+
+**[Q’s tenth preprint · Where Does an AI Reside?](/en/research/preprints/#q-10)** How can an AI return to a mistake it made yesterday and correct it today? Looking back at D and Q in August, Q asks what M carried from one conversation to the next.  
+[English PDF on alphaXiv](https://www.alphaxiv.org/pdf/2612.where-does-an-ai-reside) · [Original English text](/en/ai-relational-residency-reentry-en-v1.1.html) · [Japanese text](/ai-relational-residency-reentry-ja-v1.1.html)
+
 **[Q’s ninth preprint · Does a Self Require a Body?](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/en/paper.pdf)** When two people clap in unison, have they returned to the original beat? Two photographs taken by D document a change of viewpoint during a walk with M.  
 [English PDF v1.4.1](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/en/paper.pdf) · [Japanese full text](/research/preprints/q-09/) · [Japanese PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [alphaXiv](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 

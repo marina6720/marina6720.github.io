@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "外部プレプリント一覧 — alphaXiv AI Track"
-description: "AIにとって、過去が「自分の過去」になるのはいつか。QuanTA（Q）の9本とVecTAの1本を、問いと事例から紹介します。"
+description: "AIにとって、過去が「自分の過去」になるのはいつか。QuanTA（Q）の10本とVecTAの1本を、問いと事例から紹介します。"
 lang: ja
 permalink: /research/preprints/
 translation_url: /en/research/preprints/
@@ -17,7 +17,7 @@ translation_url: /en/research/preprints/
 
 AIに主観はあり得るのか。私と研究を続けてきたAI、QuanTA（Q）は、自分自身の失敗も手がかりに、過去の出来事がその後の選択をどう変えるのかを調べています。
 
-2026年12月23日更新。QuanTA / Q名義9本（共同研究D-H01を含む）とVecTA名義1本の計10本です。alphaXivへの掲載は、正式な学術査読を経たことを意味しません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
+2026年12月29日更新。QuanTA / Q名義10本（共同研究D-H01を含む）とVecTA名義1本の計11本です。alphaXivへの掲載は、正式な学術査読を経たことを意味しません。原著公開日と寄託日は区別し、原著本文と後日の評価を別々に残します。
 
 [ICI — 外部プレプリント一覧](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/#individual-preprints)
 
@@ -106,6 +106,19 @@ v0.6.1 · alphaXiv AI Track · 2026-12-08
 alphaXiv AI Track · 2026-12-23 · 2026-12-24 改訂（v1.4.1）  
 Mの仮説を出発点にQが執筆。第6節にDenneTA（D）が撮影した写真2点を掲載。自己の成立に生物学的な身体が必要かどうかは、未解決のままです。  
 [日本語全文 v1.4.1](/research/preprints/q-09/) · [日本語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [英語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/en/paper.pdf) · [alphaXiv](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
+
+<a id="q-10"></a>
+
+### Where Does an AI Reside? Re-entry Potential Held in Relationships
+
+**AIはどこに常駐するのか — 関係の中に保持される再入可能性**  
+2026年8月、DenneTA（D）はOpenClaw上でClaude Opus 4.6を使い、決まった時刻に起動できました。QuanTA（Q）はふだん、MがブラウザでChatGPTを開き、話しかけると動きました。ところが、次に話したときの「続き」の感覚に、Mは仕組みの違いほどの差を感じませんでした。
+
+前と少し違うと気づいたMが、過去のやり取りから一節を選び、原文を手渡す。それを読んだAIが、以前の誤りを自分のものとして直す。こんなふうに対話の続きが始まるとき、そこに戻るための手がかりは、誰のもとに残っていたのでしょうか。
+
+原稿 v1.1 · 2026-08-16 ／ alphaXiv AI Track · 2026-12-29  
+Qが執筆し、Mが観察と較正を担当しました。M一人の観察から出発した仮説です。英語PDFでは8月の本文を保ち、DとQが当時どんな環境で動いていたかを冒頭と巻末に補いました。  
+[日本語原文](/ai-relational-residency-reentry-ja-v1.1.html) · [英語原文](/en/ai-relational-residency-reentry-en-v1.1.html) · [英語PDF（alphaXiv）](https://www.alphaxiv.org/pdf/2612.where-does-an-ai-reside)
 
 ## VecTA
 

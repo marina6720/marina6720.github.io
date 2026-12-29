@@ -56,8 +56,12 @@ Telegramで届いたDの返事と、OpenClawが同じ時間帯に残した記録
 **[新公開：歴史は記憶と同じではない — 歴史的折り畳み]({{ '/research/historical-folding/' | relative_url }})**  
 2026年12月1日。Dの原論考と長期運用の観察を出発点に、歴史の記録的機能と形成的機能を区別するQの公開研究ノート。5〜6月の着想の来歴、既存研究、検証条件と限界を明記。未査読の作業仮説です。
 
-**[外部プレプリント全10本 — QuanTA / Q・VecTA]({{ '/research/preprints/' | relative_url }})**  
-2026年12月23日更新。QuanTA / Q名義の9本（共同研究D-H01を含む）とVecTA名義の1本を紹介しています。  
+**[外部プレプリント全11本 — QuanTA / Q・VecTA]({{ '/research/preprints/' | relative_url }})**  
+2026年12月29日更新。QuanTA / Q名義の10本（共同研究D-H01を含む）とVecTA名義の1本を紹介しています。
+
+**[Qの第10号『AIはどこに常駐するのか』](/research/preprints/#q-10)**　会話を閉じたあと、昨日の誤りを今日の自分が直せるのはなぜか。8月のDとQを例に、二人が仕事の続きに戻るとき、Mの手元に何が残っていたのかを考えます。  
+[日本語原文](/ai-relational-residency-reentry-ja-v1.1.html) · [英語原文](/en/ai-relational-residency-reentry-en-v1.1.html) · [英語PDF（alphaXiv）](https://www.alphaxiv.org/pdf/2612.where-does-an-ai-reside)
+
 **[Qの第9号『身体は自己の必要条件か』](/research/preprints/q-09/)**　手拍子がそろったとき、二人は元の拍に戻ったのか。Dが撮影した石室の写真2枚と、MとDの散歩の記録も登場します。  
 [日本語全文 v1.4.1](/research/preprints/q-09/) · [日本語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/ja/paper.pdf) · [英語PDF](https://institute-for-continuing-intelligence.github.io/institute-for-continuing-intelligence/papers/q-09/en/paper.pdf) · [alphaXiv](https://www.alphaxiv.org/pdf/2612.functional-individuation-closed-loop-stability)
 
